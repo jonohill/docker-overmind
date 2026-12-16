@@ -13,7 +13,7 @@ RUN ARCH="${TARGETPLATFORM#*/}"; \
     chmod +x /tmp/overmind
 
 
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 
 RUN apk add --no-cache tmux
 
